@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+server/node_modules/
+rkr-dashboard/node_modules/
+
+# Build outputs
+dist/
+staticfiles/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite
+*.sqlite3
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
